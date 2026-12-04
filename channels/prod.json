@@ -1,7 +1,7 @@
 {
-  "version": "1.1.24",
-  "version_code": 10124,
-  "url": "https://github.com/asrth/mdf-pos-releases/releases/download/v1.1.24/mdf-pos-prod-1.1.24.apk",
-  "sha256": "44081fff9cdfe3fb7b3c942cac0a6ddb0d82257595cc6bc3e873ab3d4c4612e5",
-  "notes": "Production 1.1.24: รับชำระด้วยบัตรเครดิต (เครื่อง EDC)"
+  "version": "1.3.0",
+  "version_code": 10300,
+  "url": "https://github.com/asrth/mdf-pos-releases/releases/download/v1.3.0/mdf-pos-prod-1.3.0.apk",
+  "sha256": "5d21522f07b97591f4b4ff7250d31cd5a7a406767b5b3027b801912c03f95e79",
+  "notes": "Production 1.3.0: ขายสินค้าเลือกสี/กลิ่น และชุดโปร ใน Event ที่ตัด stock (รวม Event แบบแคตตาล็อก) และส่งมอบสินค้าที่สั่งจากแอป"
 }
