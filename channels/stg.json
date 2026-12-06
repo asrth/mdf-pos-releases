@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
-  "version_code": 10200,
-  "url": "https://github.com/asrth/mdf-pos-releases/releases/download/stg-v1.2.0/mdf-pos-stg-1.2.0.apk",
-  "sha256": "4b661e5dca00b48464270a958fa2f2e3394f9e7164705d11c281ee45d5ccf55b",
-  "notes": "ขายสินค้าแบบเลือกสี/กลิ่น และชุดโปร ใน Event ที่ตัด stock พร้อมแสดงจำนวนคงเหลือ"
+  "version": "1.4.0",
+  "version_code": 10400,
+  "url": "https://github.com/asrth/mdf-pos-releases/releases/download/stg-v1.4.0/mdf-pos-stg-1.4.0.apk",
+  "sha256": "24cc0dcbb0fc3e85313ac42818644a812fe2b01b9cf1fe5a0963184671cc5af9",
+  "notes": "เมนูใหม่ รับสินค้าหน้า Event: เครื่องแสดง QR ให้ลูกค้าสแกนจากแอป แล้วกดยืนยันส่งของ"
 }
