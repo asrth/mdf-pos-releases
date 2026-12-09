@@ -1,7 +1,7 @@
 {
-  "version": "1.4.1",
-  "version_code": 10401,
-  "url": "https://github.com/asrth/mdf-pos-releases/releases/download/stg-v1.4.1/mdf-pos-stg-1.4.1.apk",
-  "sha256": "a3e62952661440472b9198da8d2349ba120ab3bee322073aebcec81b02b4ef40",
-  "notes": "ส่ง UUID ของเครื่องขึ้นระบบ เพื่อแสดงในหน้าอุปกรณ์ POS บน BO"
+  "version": "1.4.2",
+  "version_code": 10402,
+  "url": "https://github.com/asrth/mdf-pos-releases/releases/download/stg-v1.4.2/mdf-pos-stg-1.4.2.apk",
+  "sha256": "4abf4d70fdc81fb69c8a9bb264db08bb54d88883a27a401da0d028c8b4937bb9",
+  "notes": "รับบัตรผ่านเครื่อง Beam Bolt+ (ปุ่มจะขึ้นเฉพาะเครื่องที่จับคู่ Bolt+ แล้ว)"
 }
