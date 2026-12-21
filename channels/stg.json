@@ -1,7 +1,7 @@
 {
-  "version": "1.4.2",
-  "version_code": 10402,
-  "url": "https://github.com/asrth/mdf-pos-releases/releases/download/stg-v1.4.2/mdf-pos-stg-1.4.2.apk",
-  "sha256": "4abf4d70fdc81fb69c8a9bb264db08bb54d88883a27a401da0d028c8b4937bb9",
-  "notes": "รับบัตรผ่านเครื่อง Beam Bolt+ (ปุ่มจะขึ้นเฉพาะเครื่องที่จับคู่ Bolt+ แล้ว)"
+  "version": "1.4.4",
+  "version_code": 10404,
+  "url": "https://github.com/asrth/mdf-pos-releases/releases/download/stg-v1.4.4/mdf-pos-stg-1.4.4.apk",
+  "sha256": "39f1a2d857379dcb617bd746090e8c05ea013fded9f49163b1a41dd1d01ddae1",
+  "notes": "ยกเลิกบิลได้เองโดยไม่ต้องใช้รหัสหัวหน้า และพิมพ์ใบยกเลิกบิล"
 }
