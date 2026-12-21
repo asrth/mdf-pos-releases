@@ -1,7 +1,7 @@
 {
-  "version": "1.4.1",
-  "version_code": 10401,
-  "url": "https://github.com/asrth/mdf-pos-releases/releases/download/v1.4.1/mdf-pos-prod-1.4.1.apk",
-  "sha256": "4c480b58983ba59058a2562dc17fd037a3ec7ec1912c28bb08d00d76f995f094",
-  "notes": "เมนูใหม่ รับสินค้าหน้า Event (สแกน QR จากแอปลูกค้า) และส่ง UUID ของเครื่องขึ้นระบบ"
+  "version": "1.4.5",
+  "version_code": 10405,
+  "url": "https://github.com/asrth/mdf-pos-releases/releases/download/v1.4.5/mdf-pos-prod-1.4.5.apk",
+  "sha256": "07ee895e7dc25e348aadda2020f09ee254190471500ad7244dc760ee63f42424",
+  "notes": "โลโก้วิธีชำระกลาง QR, แสดงวิธีคืนเงินก่อนยกเลิกบิล, รองรับ QR e-wallet ผ่าน Beam และบัตรผ่านเครื่อง Beam (เมื่อเปิดใช้งาน)"
 }
