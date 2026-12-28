@@ -1,7 +1,7 @@
 {
-  "version": "1.4.5",
-  "version_code": 10405,
-  "url": "https://github.com/asrth/mdf-pos-releases/releases/download/stg-v1.4.5/mdf-pos-stg-1.4.5.apk",
-  "sha256": "e361bedcd3618d8824546286b89cca33feb5d31270bc9703fc89845c0b573851",
-  "notes": "โลโก้วิธีชำระกลาง QR, แสดงวิธีคืนเงินก่อนยกเลิกบิล, รองรับ QR e-wallet ผ่าน Beam และบัตรผ่านเครื่อง Beam (เมื่อเปิดใช้งาน)"
+  "version": "1.6.0",
+  "version_code": 10600,
+  "url": "https://github.com/asrth/mdf-pos-releases/releases/download/stg-v1.6.0/mdf-pos-stg-1.6.0.apk",
+  "sha256": "0ad31c718f3c858d4362318ee07fa343fbf304e5f0c56730413242c39ddf4484",
+  "notes": "นับสต็อกหลังจบงานบนเครื่อง POS และแสดงส่วนต่างหลังส่งผลนับ (เฉพาะงานที่แยกยอดแล้ว)"
 }
